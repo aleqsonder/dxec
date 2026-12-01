@@ -31,3 +31,7 @@ hello
 *.su
 *.idb
 *.pdb
+
+# Cache
+*.cache
+compile_commands.json
